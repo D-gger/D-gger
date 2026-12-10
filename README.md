@@ -55,8 +55,3 @@ Founder of **[Atherix](https://atherix.org)**.
 - 💬 Discord: `@d4gg3r`
 - 📧 Email: abood.qibii@gmail.com
 
-<div align="center">
-
-_Always building. Always shipping._ ⚡
-
-</div>
