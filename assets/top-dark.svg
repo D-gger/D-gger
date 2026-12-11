@@ -82,14 +82,6 @@
 @media (prefers-reduced-motion:reduce){.rise,.blob,.grad,.star{animation:none}}
 </style>
 <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
-<div class="page"><div class="bar">
-  <div class="brand"><span class="avatar">D</span><span>Dagger</span></div>
-  <div class="navchip"><span class="nl on">What I do</span><span class="nl">Projects</span><span class="nl">Tech Stack</span><span class="nl">Stats</span><span class="nl">Connect</span></div>
-  <div class="right">
-    <div class="themechip"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg><span class="sw"><i></i></span></div>
-    <span class="btn tint sm">Atherix <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" ><path d="M7 17L17 7M7 7h10v10"/></svg></span>
-  </div>
-</div><div class="main"><div class="hero glass rise">
   <div class="badge"><span class="star"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span>Founder of Atherix</span><span class="dot">•</span><span>Node.js · Rust · Java</span></div>
   <h1><span class="hand"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span><span>Hey, I’m <span class="grad">Dagger</span>, a developer</span></h1>
   <p class="lead"><b>Full-stack &amp; app developer</b> building things with Node.js, Rust, and Java. Founder of <u>Atherix</u>.</p>
